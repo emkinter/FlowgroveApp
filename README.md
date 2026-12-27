@@ -37,7 +37,8 @@ Flowgrove brings your household, properties, businesses and investments into one
 </p>
 
 <p align="center">
-  <img src="images/vision-overview.jpg" width="480" alt="Flowgrove’s Overview in a living room on Apple Vision Pro">
+  <img src="images/mac-overview.jpg" width="420" alt="Flowgrove’s Overview on Mac">
+  <img src="images/vision-overview.jpg" width="420" alt="Flowgrove’s Overview in a living room on Apple Vision Pro">
 </p>
 
 <p align="center">
