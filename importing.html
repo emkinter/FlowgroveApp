@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Importing Statements into Flowgrove</title>
+  <meta name="description" content="The CSV formats Flowgrove imports, how review works, and how to fix common problems.">
+  <link rel="icon" href="images/icon.png">
+  <link rel="apple-touch-icon" href="images/icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="index.html"><img src="images/icon.png" alt="">Flowgrove</a>
+      <nav class="nav-links" aria-label="Main">
+        <a href="index.html">Overview</a>
+        <a href="whats-new.html">What’s New</a>
+        <a href="support.html">Support</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="prose">
+    <h1>Importing Statements</h1>
+    <p class="updated">Bring CSV files from your bank, Apple Card or Finances 2 into Flowgrove on iPhone, iPad, Mac or Apple Vision Pro.</p>
+
+    <h2>Import a file</h2>
+    <ol>
+      <li>Export your transactions as a CSV file from your bank’s website or app.</li>
+      <li>In Flowgrove, open <strong>Data sources</strong> and choose <strong>Import CSV</strong>.</li>
+      <li>Choose <strong>Choose a CSV file…</strong>, or paste the text and choose <strong>Review transactions</strong>. To see the format first, choose <strong>Use an example</strong>.</li>
+      <li>Pick the account the statement belongs to, and check the matching account on every row. Turn off <strong>Include transaction</strong> for rows you don’t want.</li>
+      <li>Import. Nothing is saved until this step.</li>
+    </ol>
+
+    <h2>Bank and card statements</h2>
+    <p>The first row names the columns. Dates can be <code>YYYY-MM-DD</code> or <code>MM/DD/YYYY</code>. Use positive amounts for money in and negative amounts for money out.</p>
+    <div class="table-wrap">
+    <table>
+      <tr><th scope="col">Column</th><th scope="col">Needed</th><th scope="col">Notes</th></tr>
+      <tr><td><code>Date</code></td><td>Yes</td><td>The date of the transaction</td></tr>
+      <tr><td><code>Description</code></td><td>Yes</td><td>What the statement calls it</td></tr>
+      <tr><td><code>Amount</code></td><td>Yes, or the next two</td><td>One signed amount</td></tr>
+      <tr><td><code>Debit</code>, <code>Credit</code></td><td>Instead of Amount</td><td>Separate columns for money out and money in</td></tr>
+      <tr><td><code>Category</code></td><td>No</td><td>Matched to a Flowgrove account with the same name</td></tr>
+    </table>
+    </div>
+<pre><code>Date,Description,Amount,Category
+2026-12-01,Paycheck,3900.00,Earned income
+2026-12-03,Corner Market,-84.20,Groceries</code></pre>
+
+    <h2>Apple Card</h2>
+    <p>Export a monthly statement’s transactions as a CSV from the Wallet app or card.apple.com, then import the file as it is. Flowgrove recognizes purchases, payments, Daily Cash adjustments and interest, and asks when a row could be posted more than one way. Your category and payment-account choices are remembered for next time.</p>
+
+    <h2>Finances 2</h2>
+    <p>Export your transactions as a CSV and import the file as it is. Flowgrove reads the date, account, amount, currency, category and counter account, groups the parts of a split, and shows which accounts it will use or create.</p>
+
+    <h2>Good to know</h2>
+
+    <details>
+      <summary>What happens to rows I’ve already imported?</summary>
+      <p>A row with the same date, description, amount and account is marked as a duplicate and skipped. If you really made two identical purchases on one day, add the second one yourself.</p>
+    </details>
+
+    <details>
+      <summary>How should I handle transfers and card payments?</summary>
+      <p>Match them to your other financial account, not to an expense. If you import statements from both sides of a transfer, skip it the second time.</p>
+    </details>
+
+    <details>
+      <summary>How should I handle refunds?</summary>
+      <p>Match the refund to the expense category of the original purchase.</p>
+    </details>
+
+    <details>
+      <summary>Is there a size limit?</summary>
+      <p>Yes: 5 MB and 10,000 rows for each import. Split a larger export into several files.</p>
+    </details>
+
+    <details>
+      <summary>My file won’t import.</summary>
+      <p>Check that it’s a CSV saved as UTF-8 text, that the first row names the columns, and that amounts are in US dollars. PDF and Numbers files can’t be read; export them as CSV first.</p>
+    </details>
+  </main>
+
+  <footer>
+    <nav aria-label="Footer">
+      <a href="index.html">Overview</a>
+      <a href="whats-new.html">What’s New</a>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy Policy</a>
+    </nav>
+    <p>Flowgrove is a planning and record-keeping tool. It doesn’t provide financial, tax or legal advice, and it doesn’t file tax returns.</p>
+    <p>© 2026 Ekkehard Koch</p>
+  </footer>
+</body>
+</html>
