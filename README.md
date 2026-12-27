@@ -36,6 +36,16 @@ Flowgrove brings your household, properties, businesses and investments into one
   <img src="images/05-entities.jpg" width="180" alt="The household, a rental property and a portfolio, each with its own books">
 </p>
 
+<p align="center">
+  <img src="images/vision-overview.jpg" width="480" alt="Flowgrove’s Overview in a living room on Apple Vision Pro">
+</p>
+
+<p align="center">
+  <img src="images/tv-overview.jpg" width="400" alt="Flowgrove’s Overview on Apple TV">
+  <img src="images/ipad-overview.jpg" width="200" alt="Flowgrove’s Overview on iPad">
+  <img src="images/watch-entities.png" width="140" alt="Cashflow by entity on Apple Watch">
+</p>
+
 *Screenshots show the sample workspace included with the app.*
 
 ## Features

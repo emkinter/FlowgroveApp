@@ -190,6 +190,7 @@ td code { white-space: nowrap; }
 .devices figure { margin: 0; text-align: center; }
 .devices figcaption { color: var(--text-secondary); font-size: 14px; margin-top: 10px; }
 .devices img { display: block; margin: 0 auto; max-width: 100%; border: 1px solid var(--border); border-radius: 18px; }
+.devices .vision { width: 720px; }
 .devices .tv { width: 440px; }
 .devices .pad { width: 260px; }
 .devices .watch { width: 150px; border-radius: 34px; }
