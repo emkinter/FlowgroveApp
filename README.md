@@ -6,7 +6,7 @@
 
 <p align="center">
   <strong>Cashflow with purpose.</strong><br>
-  See your income, expenses, assets and debts in one clear picture.<br>
+  See your income, expenses, assets and liabilities in one clear picture.<br>
   For iPhone, iPad, Mac, Apple Watch, Apple TV and Apple Vision Pro.
 </p>
 
@@ -32,7 +32,7 @@ Flowgrove brings your household, properties, businesses and investments into one
   <img src="images/01-overview.jpg" width="180" alt="The Overview with net monthly cashflow, income, expenses and a six-month trend">
   <img src="images/02-income-statement.jpg" width="180" alt="The income statement with actual and planned amounts">
   <img src="images/03-activity-budgets.jpg" width="180" alt="Activity budgets compared with actual spending">
-  <img src="images/04-debt-payoff.jpg" width="180" alt="A debt payoff comparison with estimated interest and payoff time">
+  <img src="images/04-debt-payoff.jpg" width="180" alt="Plans for paying down liabilities, with estimated interest and payoff time">
   <img src="images/05-entities.jpg" width="180" alt="The household, a rental property and a portfolio, each with its own books">
 </p>
 
@@ -52,7 +52,7 @@ Flowgrove brings your household, properties, businesses and investments into one
 ## Features
 
 ### Statements
-- Income statement, balance sheet and household analysis, with actual and planned amounts side by side
+- An income statement for income and expenses, a balance sheet for assets and liabilities, and a household analysis, with actual and planned amounts side by side
 - Reports for a month, the year to date or a full past year
 - Earned, passive and portfolio income
 - Separate books for each entity, and consolidated statements for all of them
@@ -64,7 +64,7 @@ Flowgrove brings your household, properties, businesses and investments into one
 
 ### Planning
 - Activity budgets from quantities and costs, or from your actual history
-- Cashflow-first, avalanche and snowball debt payoff comparisons
+- Cashflow-first, avalanche and snowball plans for paying down liabilities such as loans and cards
 - A tax workspace for classifications and accountant adjustments, with a CSV to share
 
 ### Your devices
