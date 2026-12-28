@@ -32,7 +32,7 @@ Flowgrove brings your household, properties, businesses and investments into one
   <img src="images/01-overview.jpg" width="180" alt="The Overview with net monthly cashflow, income, expenses and a six-month trend">
   <img src="images/02-income-statement.jpg" width="180" alt="The income statement with actual and planned amounts">
   <img src="images/03-activity-budgets.jpg" width="180" alt="Activity budgets compared with actual spending">
-  <img src="images/04-debt-payoff.jpg" width="180" alt="Plans for paying down liabilities, with estimated interest and payoff time">
+  <img src="images/04-liabilities.jpg" width="180" alt="Plans for paying down liabilities, with estimated interest and payoff time">
   <img src="images/05-entities.jpg" width="180" alt="The household, a rental property and a portfolio, each with its own books">
 </p>
 
